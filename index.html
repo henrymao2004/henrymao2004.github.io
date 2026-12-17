@@ -804,7 +804,7 @@
       <div class="mountain-fallback" style="display:none;"></div>
       <div class="mountain-content">
         <h2>Play On</h2>
-        <p class="mountain-sub">Play with grace, even in the pouring rain.</p>
+        <p class="mountain-sub">With actions, not just words.</p>
         <div class="mountain-actions">
           <a href="mailto:xutao.henry.mao@gmail.com" class="mountain-cta">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
@@ -1051,16 +1051,15 @@
     })();
     function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
 
-    // Rotate football-inspired footer lines on each visit
+    // Rotate curated footer quotes on each visit
     (function() {
       var motto = document.querySelector('.mountain-sub');
       var quotes = [
-        'Play with grace, even in the pouring rain.',
-        'Look up, find the space, and keep running.',
-        'Some nights under the floodlights stay with you forever.',
-        'One touch forward, always toward the light.'
+        'With actions, not just words.',
+        'If I have to make a tackle, then I have already made a mistake.',
+        'You see it when you understand it.'
       ];
-      var key = 'xm-footer-quote-v2';
+      var key = 'xm-footer-quote-v3';
       var previous;
       try { previous = localStorage.getItem(key); } catch (_) {}
       var choices = quotes.filter(q => q !== previous);
