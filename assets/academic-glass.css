@@ -280,7 +280,7 @@ body .portrait-dock a {
   flex: 1; min-width: 0; aspect-ratio: 1; border-radius: 50%;
   transition: background .2s, transform .25s var(--ease);
 }
-.portrait-dock svg { width: 18px; height: 18px; filter: drop-shadow(0 1px 2px #0004); }
+.portrait-dock svg { width: 17px; height: 17px; filter: drop-shadow(0 1px 2px #0004); }
 .portrait-dock a:is(:hover, :focus-visible) { background: #ffffff44; transform: translateY(-2px); }
 .portrait-dock a::after {
   content: attr(data-hint); position: absolute; bottom: calc(100% + 13px); left: 50%;
