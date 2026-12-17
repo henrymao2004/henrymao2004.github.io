@@ -151,7 +151,7 @@
         <a href="https://www.vanderbilt.edu/" target="_blank" rel="noopener noreferrer"><img src="images/vanderbilt.png" alt="Vanderbilt">Vanderbilt University</a>.
       </p>
       <p>
-        My research studies <strong>agent misbehavior and how to evaluate it</strong>. As LLM agents act in real environments, delegate across multi-agent teams, and retain memory to improve themselves, they fail in ways that static benchmarks miss. I build sandboxed evaluations and automated red-teaming systems to surface these failures, and analyze internal model signals to catch and mitigate them.
+        My research studies <strong>agent misbehavior and how to evaluate it</strong>. As LLM agents act under pressure in real workflows, delegate across multi-agent teams, and retain memory to improve themselves, they fail in ways that static benchmarks miss. I build interactive evaluations and adversarial discovery systems to surface these failures, and analyze internal model signals to catch and mitigate them.
       </p>
       <p>
         I am always glad to discuss new research ideas, collaborations, or research internship opportunities—feel free to reach out!
@@ -177,7 +177,7 @@
         <ul class="intro-work">
           <li>
             <h3 data-zh="博士研究">Doctoral studies</h3>
-            <p data-zh="香港城市大学计算机科学一年级博士生，研究方向聚焦 Agent 异常行为、系统安全与大规模沙箱评测。">First-year Ph.D. student in Computer Science at City University of Hong Kong, studying agent misbehavior, safety, and evaluation.</p>
+            <p data-zh="香港城市大学计算机科学一年级博士生，研究方向聚焦 Agent 异常行为、评测与可解释性。">First-year Ph.D. student in Computer Science at City University of Hong Kong, studying agent misbehavior, evaluation, and interpretability.</p>
           </li>
           <li>
             <h3 data-zh="导师与合作">Advisors &amp; collaborators</h3>
@@ -216,8 +216,8 @@
             <p data-zh="已录用论文包括 5 篇 ICLR 2027（其中一作/共一 3 篇：AHA、CAVE、TrustFork）、NeurIPS 2026（TAME）、ICML 2026（STARE）、EMNLP 2026 Findings（MemMark）以及 2 篇 AAAI 2026（含 1 篇 Oral）。">Accepted papers include five papers at ICLR 2027 (three first-author: AHA, CAVE, and TrustFork), alongside TAME at NeurIPS 2026, STARE at ICML 2026, MemMark at EMNLP 2026 Findings, and two papers at AAAI 2026 (including 1 Oral).</p>
           </li>
           <li>
-            <h3 data-zh="开源沙箱评测与数据集">Open evaluations &amp; datasets</h3>
-            <p data-zh="在 GitHub 与 Hugging Face 开源了基于容器沙箱的评测与红队框架（AHA、CAVE、TrustFork 及 PASB 基准）与数据集。">Released reproducible Docker/Harbor sandboxes, red-teaming engines, and evaluation suites (AHA, CAVE, TrustFork, and the PASB benchmark) on GitHub and Hugging Face.</p>
+            <h3 data-zh="开源评测与数据集">Open evaluations &amp; datasets</h3>
+            <p data-zh="在 GitHub 与 Hugging Face 开源了 AHA、CAVE、TrustFork 与 PASB 等可复现评测框架、基准与数据集。">Released reproducible evaluation suites, adversarial discovery engines, and datasets (AHA, CAVE, TrustFork, and the PASB benchmark) on GitHub and Hugging Face.</p>
           </li>
         </ul>
       </section>
@@ -969,7 +969,7 @@
     }
 
     document.getElementById('bio-copy-btn').addEventListener('click', function(e) {
-      const text = '毛煦韬（Xutao Mao），香港城市大学计算机科学一年级在读博士生，导师为王聪教授，本科以计算机科学与数学荣誉学位毕业于美国范德堡大学。研究方向聚焦于 AI Agent 异常行为、系统安全与沙箱评测（涵盖多智能体编排安全、自动化红队、持久记忆风险与思维链可监控性），以第一作者/共同一作身份发表 ICLR、NeurIPS、ICML、EMNLP Findings、AAAI 等顶会论文。欢迎学术交流、科研合作与研究实习机会联系：xutao.henry.mao@gmail.com。';
+      const text = '毛煦韬（Xutao Mao），香港城市大学计算机科学一年级在读博士生，导师为王聪教授，本科以计算机科学与数学荣誉学位毕业于美国范德堡大学。研究方向聚焦于 AI Agent 异常行为、评测与可解释性（涵盖施压与多智能体协作失效、持久记忆风险、对抗漏洞发掘与思维链可监控性），以第一作者/共同一作身份发表 ICLR、NeurIPS、ICML、EMNLP Findings、AAAI 等顶会论文。欢迎学术交流、科研合作与研究实习机会联系：xutao.henry.mao@gmail.com。';
       copyText(text, e, '已复制中文简介');
     });
 
@@ -1002,7 +1002,7 @@
             for (var i = 1; i <= 2; i++) {
               var page = new Image();
               page.alt = 'Xutao Mao CV, page ' + i + ' of 2';
-              page.src = 'assets/cv/cv-page-' + i + '.png?v=5';
+              page.src = 'assets/cv/cv-page-' + i + '.png?v=6';
               pages.appendChild(page);
             }
           }
