@@ -374,6 +374,8 @@ body .biography a { font: inherit; }
 }
 #news .news-label { white-space: nowrap; }
 #news .news-label img { vertical-align: -.18em; object-fit: contain; border-radius: 3px; margin-right: 3px; }
+#news .news-label img[src*="news-"] { object-fit: cover; box-shadow: 0 0 0 0.5px rgba(35, 30, 27, 0.16); }
+html[data-theme="dark"] #news .news-label img[src*="news-"] { box-shadow: 0 0 0 0.5px rgba(245, 240, 235, 0.22); }
 #academic-content .news-date-badge {
   margin: 0; font: 12px/1.5 ui-monospace, monospace; color: var(--muted);
   background: none; padding: 0; border: 0;

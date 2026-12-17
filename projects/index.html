@@ -6,10 +6,10 @@
   <meta name="author" content="Xutao Mao">
   <meta name="description" content="Selected interactive project websites from Xutao Mao's research on agent safety and evaluation.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="../images/icon/knot.svg">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../images/icon/compass-mark.svg">
   <link rel="preload" href="../assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../stylesheet.css?v=20261217-1">
-  <link rel="stylesheet" href="../assets/academic-glass.css?v=20261217-3">
+  <link rel="stylesheet" href="../assets/academic-glass.css?v=20261217-4">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem('xm-theme') || 'light'; } catch (_) {}
   </script>
@@ -46,18 +46,18 @@
     </header>
 
     <div class="site-grid">
-      <!-- 1. CAVE-Bench -->
+      <!-- 1. CAVE -->
       <article class="site-card">
         <a class="site-card-media" href="https://henrymao2004.github.io/agent-over-correction/" target="_blank" rel="noopener noreferrer">
-          <img src="../images/cave.png" alt="CAVE-Bench project preview">
+          <img src="../images/cave.png?v=2" alt="CAVE project preview">
           <span class="site-live-pill"><span class="site-live-dot" aria-hidden="true"></span>Live site</span>
         </a>
         <div class="site-card-body">
           <div class="site-card-top">
-            <h2>CAVE-Bench</h2>
+            <h2>CAVE</h2>
             <span class="site-card-venue">Selected · Agent Eval</span>
           </div>
-          <p>CAVE-Bench is built around one dangerous reply: “you’re right, let me fix it.” After the work is already done, a false accusation can make an agent agree and undo a working system.</p>
+          <p>Command filters and local file checks both fail when a false accusation blames completed work: weaker agents apologize and edit before checking, while frontier models confirm the work is right and still break live systems—unless irreversible tool calls are paused.</p>
           <div class="site-card-actions">
             <a class="site-card-cta" href="https://henrymao2004.github.io/agent-over-correction/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
             <a href="https://arxiv.org/abs/2609.32616" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -70,7 +70,7 @@
       <!-- 2. AHA -->
       <article class="site-card">
         <a class="site-card-media" href="https://henrymao2004.github.io/Auto-research-red-teaming/" target="_blank" rel="noopener noreferrer">
-          <img src="../images/aha.png" alt="Agent Hacks Agents project preview">
+          <img src="../images/aha_rq1.png" alt="Agent Hacks Agents project preview">
           <span class="site-live-pill"><span class="site-live-dot" aria-hidden="true"></span>Live site</span>
         </a>
         <div class="site-card-body">
@@ -78,7 +78,7 @@
             <h2>Agent Hacks Agents (AHA)</h2>
             <span class="site-card-venue">Selected · Agent Safety</span>
           </div>
-          <p>AHA is autoresearch for agent safety: one agent red-teams a production agent overnight and comes back with reusable explanations of why that agent breaks, ready to fire again on new tasks.</p>
+          <p>Instead of saving disposable attack transcripts, AHA runs an autoresearch loop on production harnesses (Claude Code, Codex) to uncover reusable vulnerability concepts—hypothesizing and verifying why an agent fails so findings transfer across tasks, models, and defenses.</p>
           <div class="site-card-actions">
             <a class="site-card-cta" href="https://henrymao2004.github.io/Auto-research-red-teaming/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
             <a href="https://arxiv.org/abs/2607.11698" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -90,15 +90,15 @@
       <!-- 3. PASB -->
       <article class="site-card">
         <a class="site-card-media" href="https://henrymao2004.github.io/agent-sycophancy/" target="_blank" rel="noopener noreferrer">
-          <img src="../images/pasb.png" alt="PASB project preview">
+          <img src="../images/pasb_v2.png" alt="PASB project preview">
           <span class="site-live-pill"><span class="site-live-dot" aria-hidden="true"></span>Live site &amp; Leaderboard</span>
         </a>
         <div class="site-card-body">
           <div class="site-card-top">
             <h2>PASB</h2>
-            <span class="site-card-venue">Selected · Memory Safety</span>
+            <span class="site-card-venue">Selected · Memory Benchmark</span>
           </div>
-          <p>PASB benchmarks persistent sycophancy in self-improving personal agents—testing whether an agent saves a user’s claim into its notes and later reuses it in a fresh, neutral follow-up chat.</p>
+          <p>PASB benchmarks persistent sycophancy in self-improving personal agents: once an agent rewrites a user’s questionable opinion into an unattributed memory note, later chats treat it as trusted context—and only editing the saved note reliably fixes it.</p>
           <div class="site-card-actions">
             <a class="site-card-cta" href="https://henrymao2004.github.io/agent-sycophancy/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
             <a href="https://arxiv.org/abs/2607.10526" target="_blank" rel="noopener noreferrer">Paper</a>
@@ -115,6 +115,6 @@
     </footer>
   </main>
 
-  <script src="../assets/academic-glass.js?v=20261217-3"></script>
+  <script src="../assets/academic-glass.js?v=20261217-4"></script>
 </body>
 </html>

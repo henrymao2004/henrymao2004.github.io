@@ -174,7 +174,7 @@
   }
 })();
 
-// Top-left 3D dotted Möbius strip monogram.
+// Top-left 3D Alignment Compass / Armillary Sphere monogram matching our compass & warm-clay vision.
 (() => {
   const home = document.querySelector('.glass-monogram');
   const canvas = home?.querySelector('canvas');
@@ -184,34 +184,72 @@
   const tau = 2 * Math.PI;
   let phase = 0, speed = 1, target = 1, frame = 0, last = 0;
 
+  function drawRing(radius, tiltX, tiltY, spin, count, baseAlpha) {
+    const cx = Math.cos(tiltX), sx = Math.sin(tiltX);
+    const cy = Math.cos(tiltY), sy = Math.sin(tiltY);
+    for (let i = 0; i < count; i++) {
+      const a = (tau * i) / count + spin;
+      const x0 = radius * Math.cos(a);
+      const y0 = radius * Math.sin(a);
+      // Tilt around X then Y for clean 3D precession
+      const y1 = y0 * cx;
+      const z1 = y0 * sx;
+      const x2 = x0 * cy + z1 * sy;
+      const z2 = -x0 * sy + z1 * cy;
+      const depth = (z2 / radius + 1) * 0.5;
+      ctx.globalAlpha = baseAlpha * (0.28 + 0.72 * depth);
+      ctx.beginPath();
+      ctx.arc(24 + x2, 24 + y1, 0.56 + 0.34 * depth, 0, tau);
+      ctx.fill();
+    }
+  }
+
   function draw() {
     const scale = canvas.width / 48;
     ctx.setTransform(scale, 0, 0, scale, 0, 0);
     ctx.clearRect(0, 0, 48, 48);
     ctx.fillStyle = getComputedStyle(home).color;
-    const tilt = .15 * Math.sin(phase);
-    for (let i = 0; i < 56; i++) {
-      const t = tau * i / 56 + phase;
-      const x = Math.cos(t), z = Math.sin(t);
-      const twist = t / 2 - phase + .4;
-      const light = (1 + z) / 2;
-      for (let j = -2; j <= 2; j++) {
-        const width = j * 1.84;
-        const radius = 17.6 + width * Math.cos(twist);
-        const px = radius * x;
-        const py = radius * z * (x * .91 + tilt) + width * Math.sin(twist);
-        ctx.globalAlpha = .32 + light * .68;
-        ctx.beginPath();
-        ctx.arc(24 + px, 24 + py - px * .13, .59 + .18 * light, 0, tau);
-        ctx.fill();
-      }
+
+    // Two counter-precessing 3D calibration rings
+    drawRing(18.2, 1.02 + 0.14 * Math.sin(phase), phase * 0.85, phase * 0.6, 44, 0.92);
+    drawRing(14.4, -0.94 + 0.16 * Math.cos(phase * 0.8), -phase * 0.65 + 0.7, -phase * 0.8, 34, 0.72);
+
+    // Four delicate outer cardinal reference dots
+    ctx.globalAlpha = 0.42;
+    for (const [dx, dy] of [[0, -21], [21, 0], [0, 21], [-21, 0]]) {
+      ctx.beginPath();
+      ctx.arc(24 + dx, 24 + dy, 0.72, 0, tau);
+      ctx.fill();
     }
+
+    // Center 4-point alignment compass star gently breathing in place
+    const starR = 6.2 + 0.35 * Math.sin(phase * 2.1);
+    const innerR = 1.85;
+    const sway = 0.12 * Math.sin(phase * 1.15);
+    ctx.save();
+    ctx.translate(24, 24);
+    ctx.rotate(sway);
+    ctx.globalAlpha = 0.94;
+    ctx.beginPath();
+    ctx.moveTo(0, -starR);
+    ctx.lineTo(innerR, -innerR);
+    ctx.lineTo(starR, 0);
+    ctx.lineTo(innerR, innerR);
+    ctx.lineTo(0, starR);
+    ctx.lineTo(-innerR, innerR);
+    ctx.lineTo(-starR, 0);
+    ctx.lineTo(-innerR, -innerR);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+    ctx.globalAlpha = 1;
   }
+
   function tick(now) {
     frame = 0;
     if (!last || now - last >= 32) {
-      speed += (target - speed) * .14;
-      phase += Math.min(65, last ? now - last : 0) * .00053 * speed;
+      speed += (target - speed) * .12;
+      phase += Math.min(65, last ? now - last : 0) * .00062 * speed;
       last = now;
       draw();
     }
@@ -225,7 +263,7 @@
     draw();
     if (!reduced.matches) frame = requestAnimationFrame(tick);
   }
-  home.addEventListener('pointerenter', () => target = 2.6);
+  home.addEventListener('pointerenter', () => target = 2.8);
   home.addEventListener('pointerleave', () => target = 1);
   reduced.addEventListener('change', refresh);
   document.addEventListener('visibilitychange', refresh);
