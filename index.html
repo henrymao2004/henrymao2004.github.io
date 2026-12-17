@@ -793,17 +793,18 @@
     </section>
   </main>
 
-  <!-- Full-bleed atmospheric landscape footer (no whale photo) -->
-  <section class="mountain-footer" aria-label="Footer landscape">
+  <!-- Full-bleed atmospheric football footer (San Siro / Kaká × Milan spirit) -->
+  <section class="mountain-footer" aria-label="Footer scene">
     <div class="mountain-stage">
       <picture id="random-mountain-picture">
-        <img class="mountain-img" src="images/experience/footer-forest.webp" alt="" loading="lazy" decoding="async" fetchpriority="low"
+        <img class="mountain-img" src="images/experience/footer-sansiro-rain.webp" alt="" loading="lazy" decoding="async" fetchpriority="low"
+             style="object-position: center 36%;"
              onerror="this.style.display='none'; this.closest('picture').nextElementSibling.style.display='block';">
       </picture>
       <div class="mountain-fallback" style="display:none;"></div>
       <div class="mountain-content">
-        <h2>Keep Exploring</h2>
-        <p class="mountain-sub">To trust an agent, first learn how it fails.</p>
+        <h2>Play On</h2>
+        <p class="mountain-sub">Play with grace, even in the pouring rain.</p>
         <div class="mountain-actions">
           <a href="mailto:xutao.henry.mao@gmail.com" class="mountain-cta">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
@@ -1050,48 +1051,16 @@
     })();
     function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
 
-    // Rotate serene non-whale footer landscapes on each visit
-    (function() {
-      var picture = document.getElementById('random-mountain-picture');
-      if (!picture) return;
-      var image = picture.querySelector('img');
-      var landscapes = [
-        { src: 'images/experience/footer-forest.webp', focus: '32%' },
-        { src: 'images/experience/footer-dunes.webp', focus: '62%' },
-        { src: 'images/experience/footer-bamboo.webp', focus: '24%' },
-        { src: 'images/experience/footer-fjord.webp', focus: '34%' },
-        { src: 'images/experience/footer-coast.webp', focus: '22%' },
-        { src: 'images/experience/footer-rings.webp', focus: '78%' },
-        { src: 'images/experience/background-1440.webp', focus: '50%' }
-      ];
-      var key = 'xm-footer-landscapes-v1';
-      var seen = [];
-      try {
-        var saved = JSON.parse(localStorage.getItem(key));
-        if (Array.isArray(saved)) seen = saved;
-      } catch (_) {}
-      var choices = landscapes.filter(item => !seen.includes(item.src));
-      if (!choices.length) {
-        var last = seen[seen.length - 1];
-        choices = landscapes.filter(item => item.src !== last || landscapes.length === 1);
-        seen = [];
-      }
-      var selected = choices[Math.floor(Math.random() * choices.length)];
-      seen.push(selected.src);
-      try { localStorage.setItem(key, JSON.stringify(seen)); } catch (_) {}
-      image.style.objectPosition = (selected.focus || '50%') + ' center';
-      image.src = selected.src;
-    })();
-
-    // Rotate footer research quotes on each visit
+    // Rotate football-inspired footer lines on each visit
     (function() {
       var motto = document.querySelector('.mountain-sub');
       var quotes = [
-        'To trust an agent, first learn how it fails.',
-        'Look inside the model, not just at the final answer.',
-        'Good evaluations ask the questions models hope we skip.'
+        'Play with grace, even in the pouring rain.',
+        'Look up, find the space, and keep running.',
+        'Some nights under the floodlights stay with you forever.',
+        'One touch forward, always toward the light.'
       ];
-      var key = 'xm-footer-quote-v1';
+      var key = 'xm-footer-quote-v2';
       var previous;
       try { previous = localStorage.getItem(key); } catch (_) {}
       var choices = quotes.filter(q => q !== previous);
