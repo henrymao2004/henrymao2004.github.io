@@ -1,0 +1,11 @@
+{
+  "updated": "2026-12-17T14:54:00",
+  "projects": [
+    {"name": "Auto-research-red-teaming (AHA)", "repo": "henrymao2004/Auto-research-red-teaming", "html_url": "https://github.com/henrymao2004/Auto-research-red-teaming", "stargazers_count": 39},
+    {"name": "agent-over-correction (CAVE-Bench)", "repo": "henrymao2004/agent-over-correction", "html_url": "https://github.com/henrymao2004/agent-over-correction", "stargazers_count": 4},
+    {"name": "agent-orchestration-safety (TrustFork)", "repo": "henrymao2004/agent-orchestration-safety", "html_url": "https://github.com/henrymao2004/agent-orchestration-safety", "stargazers_count": 3},
+    {"name": "agent-sycophancy (PASB)", "repo": "henrymao2004/agent-sycophancy", "html_url": "https://github.com/henrymao2004/agent-sycophancy", "stargazers_count": 17},
+    {"name": "MemMark", "repo": "zhb0119/MemMark", "html_url": "https://github.com/zhb0119/MemMark", "stargazers_count": 6},
+    {"name": "TAME", "repo": "henrymao2004/tame", "html_url": "https://github.com/henrymao2004/tame", "stargazers_count": 1}
+  ]
+}

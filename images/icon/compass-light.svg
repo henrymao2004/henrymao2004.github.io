@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Compass pointer</title>
+  <path d="M3 3 L20.5 10.2 L12.8 12.8 L10.2 20.5 Z" fill="#231e1b" stroke="#fcfaf6" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M3 3 L20.5 10.2 L12.8 12.8 Z" fill="#231e1b"/>
+  <path d="M3 3 L12.8 12.8 L10.2 20.5 Z" fill="#8f4f38"/>
+  <circle cx="11.4" cy="11.4" r="1.35" fill="#fcfaf6"/>
+</svg>

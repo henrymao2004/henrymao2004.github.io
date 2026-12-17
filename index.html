@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Xutao Mao | 毛煦韬</title>
+  <meta name="author" content="Xutao Mao">
+  <meta name="description" content="Xutao Mao is a first-year Ph.D. student at the City University of Hong Kong studying agent misbehavior, safety, and evaluation.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Xutao Mao | 毛煦韬">
+  <meta property="og:description" content="First-year Ph.D. student at the City University of Hong Kong studying agent misbehavior, safety, and evaluation.">
+  <meta property="og:url" content="https://henrymao2004.github.io/">
+  <meta property="og:image" content="https://henrymao2004.github.io/images/bio.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Portrait of Xutao Mao">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Xutao Mao | 毛煦韬">
+  <meta name="twitter:description" content="First-year Ph.D. student at the City University of Hong Kong studying agent misbehavior, safety, and evaluation.">
+  <meta name="twitter:image" content="https://henrymao2004.github.io/images/bio.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="images/icon/knot.svg">
+  <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stylesheet.css?v=20261217-1">
+  <link rel="stylesheet" href="assets/academic-glass.css?v=20261217-3">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('xm-theme') || 'light'; } catch (_) {}
+  </script>
+</head>
+<body>
+  <canvas id="sky-flock" aria-hidden="true"></canvas>
+  <script defer src="assets/ascii-flock.js?v=20261217-2"></script>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="glass-header">
+    <a class="glass-monogram" href="#about" aria-label="Xutao Mao — home">
+      <canvas width="96" height="96" aria-hidden="true">XM.</canvas>
+    </a>
+    <nav class="glass-nav" aria-label="Main navigation">
+      <span class="glass-nav-indicator" aria-hidden="true"></span>
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research-heading">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="projects/">Projects</a>
+      <a href="blog/">Blog</a>
+      <a href="files/CV-Xutao-Mao.pdf" aria-haspopup="dialog" aria-controls="pdfModal">CV</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+    </button>
+  </header>
+
+  <section id="about" class="profile" aria-labelledby="profile-name">
+    <aside>
+      <div class="portrait-frame">
+        <img src="images/bio.jpg" alt="Xutao Mao">
+        <nav class="portrait-dock" aria-label="Contact and profiles">
+          <a aria-label="Copy email" data-hint="Copy email" href="mailto:xutao.henry.mao@gmail.com" id="email-copy" class="email-link" title="Click to copy email">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"></path>
+            </svg>
+          </a>
+          <a aria-label="CV" data-hint="CV" href="files/CV-Xutao-Mao.pdf" aria-haspopup="dialog" aria-controls="pdfModal">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+              <path d="M14 2v6h6"></path>
+              <path d="M8 13h8"></path>
+              <path d="M8 17h5"></path>
+            </svg>
+          </a>
+          <a aria-label="Google Scholar" data-hint="Google Scholar" target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=O0S0uiAAAAAJ&hl=en">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 1.5 9 12 15 22.5 9 12 3Z"></path>
+              <path d="M5 12.1v4.2c0 1.2 3.1 3.2 7 3.2s7-2 7-3.2v-4.2l-7 4-7-4Z"></path>
+            </svg>
+          </a>
+          <a aria-label="GitHub" data-hint="GitHub" target="_blank" rel="noopener noreferrer" href="https://github.com/henrymao2004">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+            </svg>
+          </a>
+          <a aria-label="Hugging Face" data-hint="Hugging Face" target="_blank" rel="noopener noreferrer" href="https://huggingface.co/sevens2004">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="11.5" r="8.5"></circle>
+              <circle cx="9.2" cy="10" r="1" fill="currentColor" stroke="none"></circle>
+              <circle cx="14.8" cy="10" r="1" fill="currentColor" stroke="none"></circle>
+              <path d="M8.5 13.8c1 1.6 2.2 2.2 3.5 2.2s2.5-.6 3.5-2.2"></path>
+              <path d="M5.2 15.5c-.9.8-1.2 2-.4 2.8s2.1.6 3.1-.2"></path>
+              <path d="M18.8 15.5c.9.8 1.2 2 .4 2.8s-2.1.6-3.1-.2"></path>
+            </svg>
+          </a>
+          <a aria-label="LinkedIn" data-hint="LinkedIn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/xutao-mao-59257526b">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5ZM3 9.75h4V21H3V9.75Zm6.75 0h3.83v1.54h.05c.53-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.14V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75Z"></path>
+            </svg>
+          </a>
+        </nav>
+      </div>
+
+      <div class="profile-meta">
+        <a href="mailto:xutao.henry.mao@gmail.com">xutao.henry.mao@gmail.com</a>
+        <div class="profile-quicklinks">
+          <a href="files/CV-Xutao-Mao.pdf" aria-haspopup="dialog" aria-controls="pdfModal">CV (PDF)</a>
+          <span aria-hidden="true">·</span>
+          <a href="projects/">Project Pages</a>
+          <span aria-hidden="true">·</span>
+          <a href="blog/">Blog</a>
+        </div>
+        <div class="metrics">
+          <a class="scholar-badge" href="https://scholar.google.com/citations?user=O0S0uiAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar citations">
+            <span class="scholar-badge-label">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1.5 9 12 15 22.5 9 12 3Z"/><path d="M5 12.1v4.2c0 1.2 3.1 3.2 7 3.2s7-2 7-3.2v-4.2l-7 4-7-4Z"/></svg>
+              citations
+            </span>
+            <span class="scholar-badge-value" id="scholar-citations">123</span>
+          </a>
+        </div>
+        <div class="intro-launch">
+          <button id="intro-play" type="button" aria-haspopup="dialog" aria-controls="intro-story">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="12" fill="currentColor"/>
+              <path fill="var(--page)" d="M9.4 7.9a.65.65 0 0 1 1-.55l6.25 4.1a.65.65 0 0 1 0 1.1l-6.25 4.1a.65.65 0 0 1-1-.55Z"/>
+            </svg>
+            <span lang="en">Meet me</span>
+            <span class="intro-line" aria-hidden="true">
+              <svg viewBox="0 0 64 22" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path vector-effect="non-scaling-stroke" d="M-64 11 C-58 11 -54 6 -48 6 C-42 6 -38 16 -32 16 C-26 16 -22 8 -16 8 C-10 8 -6 14 0 14 C6 14 10 6 16 6 C22 6 26 16 32 16 C38 16 42 8 48 8 C54 8 58 14 64 14 C70 14 74 6 80 6 C86 6 90 16 96 16 C102 16 106 8 112 8 C118 8 122 14 128 14"/>
+              </svg>
+            </span>
+            <time datetime="PT48S">0:48</time>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="biography">
+      <div class="profile-names">
+        <h1 id="profile-name">Xutao Mao</h1>
+        <button type="button" id="bio-copy-btn" title="点击复制中文简介" aria-label="毛煦韬，点击复制中文简介">
+          毛煦韬
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg>
+        </button>
+      </div>
+      <p>
+        I am a first-year Ph.D. student at
+        <a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener noreferrer"><img src="images/cityu.png" alt="CityUHK">City University of Hong Kong</a>,
+        advised by Prof. <a href="https://www.cs.cityu.edu.hk/~congwang/" target="_blank" rel="noopener noreferrer">Cong Wang</a>.
+        I also work closely with Prof. <a href="https://x-zheng16.github.io" target="_blank" rel="noopener noreferrer">Xiang Zheng</a>
+        and Prof. <a href="https://bhanml.github.io/" target="_blank" rel="noopener noreferrer">Bo Han</a>.
+        Previously, I received my B.S. with Honors in Computer Science and Mathematics from
+        <a href="https://www.vanderbilt.edu/" target="_blank" rel="noopener noreferrer"><img src="images/vanderbilt.png" alt="Vanderbilt">Vanderbilt University</a>.
+      </p>
+      <p>
+        My research studies <strong>agent misbehavior and how to evaluate it</strong>. As LLM agents act in real environments, delegate across multi-agent teams, and retain memory to improve themselves, they fail in ways that static benchmarks miss. I build sandboxed evaluations and automated red-teaming systems to surface these failures, and analyze internal model signals to catch and mitigate them.
+      </p>
+      <p>
+        I am always glad to discuss new research ideas, collaborations, or research internship opportunities—feel free to reach out!
+      </p>
+    </div>
+  </section>
+
+  <!-- Full-screen bilingual interactive Meet Me slideshow -->
+  <dialog id="intro-story" lang="en" aria-label="Meet Xutao Mao">
+    <div class="intro-sky" aria-hidden="true"><canvas id="intro-flock"></canvas></div>
+    <header>
+      <div class="intro-track" aria-hidden="true"></div>
+      <div class="intro-lang" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button type="button" data-lang="zh-CN" lang="zh-CN" aria-label="中文" aria-pressed="false">中</button>
+      </div>
+      <button type="button" data-action="close" autofocus><b>Skip</b> <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="intro-scenes" aria-live="polite" aria-atomic="true">
+      <section class="work-scene" data-backdrop="dawn" data-seconds="8">
+        <img src="images/bio.jpg" alt="" width="84" height="84">
+        <h2 data-zh="毛煦韬">Xutao Mao</h2>
+        <ul class="intro-work">
+          <li>
+            <h3 data-zh="博士研究">Doctoral studies</h3>
+            <p data-zh="香港城市大学计算机科学一年级博士生，研究方向聚焦 Agent 异常行为、系统安全与大规模沙箱评测。">First-year Ph.D. student in Computer Science at City University of Hong Kong, studying agent misbehavior, safety, and evaluation.</p>
+          </li>
+          <li>
+            <h3 data-zh="导师与合作">Advisors &amp; collaborators</h3>
+            <p><span data-zh="师从 ">Advised by Prof. </span><a class="intro-project" href="https://www.cs.cityu.edu.hk/~congwang/" target="_blank" rel="noopener noreferrer" data-zh="王聪教授">Cong Wang</a><span data-zh="，并与 ">; working closely with Prof. </span><a class="intro-project" href="https://x-zheng16.github.io" target="_blank" rel="noopener noreferrer" data-zh="郑翔教授">Xiang Zheng</a><span data-zh=" 及 "> and Prof. </span><a class="intro-project" href="https://bhanml.github.io/" target="_blank" rel="noopener noreferrer" data-zh="韩波教授">Bo Han</a><span data-zh=" 保持紧密合作。">.</span></p>
+          </li>
+          <li>
+            <h3 data-zh="学术背景">Academic background</h3>
+            <p data-zh="本科以计算机科学与数学荣誉学位毕业于美国范德堡大学，此前曾于香港浸会大学担任研究助理。">B.S. with Honors in Computer Science and Mathematics from Vanderbilt University; previously Research Assistant at Hong Kong Baptist University.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="work-scene" data-backdrop="forest" data-seconds="16" hidden>
+        <h2 data-zh="我在做什么">What I’m working on</h2>
+        <ul class="intro-work">
+          <li>
+            <h3 data-zh="行动与多智能体协作安全">Action &amp; multi-agent coordination</h3>
+            <p data-zh="研究 Agent 如何在错误指责下改坏已验证正确的工作（CAVE-Bench），以及多智能体编排中伪造身份标签如何劫持任务路由与写权限（TrustFork）。">Studying how coding agents break verified work under false blame (CAVE-Bench) and how spoofed subagent identities hijack multi-agent orchestration (TrustFork).</p>
+          </li>
+          <li>
+            <h3 data-zh="持久化记忆与自我演化风险">Memory &amp; persistent misbehavior</h3>
+            <p data-zh="剖析迎合偏好如何写入长期记忆并跨会话持续生效（PASB），以及如何为 Agent 长期记忆系统嵌入状态演化归属水印（MemMark）。">Benchmarking how sycophancy gets written into long-term memory across sessions (PASB) and watermarking agent memory state evolution (MemMark).</p>
+          </li>
+          <li>
+            <h3 data-zh="自动化红队与内部可监控性">Automated red-teaming &amp; monitorability</h3>
+            <p data-zh="构建能通宵自主发掘生产级 Agent 可复用漏洞的红队系统（AHA），并从激活层机制约束 VLM 思维链套话化以恢复可监控性（TAME）。">Building autonomous autoresearch red-teaming against production agents (AHA) and activation-level enforcement to restore monitorable CoT in VLMs (TAME).</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="work-scene" data-backdrop="life" data-seconds="10" hidden>
+        <h2 data-zh="近期研究进展">Recent research</h2>
+        <ul class="intro-work">
+          <li>
+            <h3 data-zh="顶会录用">Recent acceptances</h3>
+            <p data-zh="TAME 获 NeurIPS 2026 录用，MemMark 获 EMNLP 2026 Findings 录用，另有 ICML 2026 与 AAAI 2026 Oral/Poster 等论文发表。">Accepted papers include TAME at NeurIPS 2026 and MemMark at EMNLP 2026 Findings, alongside work at ICML 2026 and AAAI 2026 (Oral &amp; Poster).</p>
+          </li>
+          <li>
+            <h3 data-zh="开源沙箱评测与数据集">Open benchmarks &amp; datasets</h3>
+            <p data-zh="在 GitHub 与 Hugging Face 开源了 AHA、CAVE-Bench、TrustFork、PASB 等基于容器沙箱的可复现评测框架与数据集。">Released reproducible Docker/Harbor sandboxes, red-teaming engines, and datasets including AHA, CAVE-Bench, TrustFork, and PASB on GitHub and Hugging Face.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="work-scene" data-backdrop="galaxies" data-seconds="7" hidden>
+        <h2 data-zh="交流合作">Exchange &amp; Collaboration</h2>
+        <ul class="intro-work">
+          <li>
+            <h3 data-zh="期待怎样的伙伴">What makes a good collaborator?</h3>
+            <p data-zh="享受与保持好奇、严谨求证的人共事——愿意深挖真实轨迹、质疑直觉假设，并让实验证据主导每一个结论。">I enjoy working with curious, rigorous collaborators who inspect real agent trajectories, question assumptions, and let empirical evidence lead.</p>
+          </li>
+          <li>
+            <h3 data-zh="一起探索什么">What could we explore together?</h3>
+            <p data-zh="从真实 Agent 在野外的诡异失效出发，一路追到模型内部表征与运行时护栏，做出经得起实践检验的安全评测。">From surprising real-world agent failures down to internal representations and runtime guardrails—building safety evaluations that truly hold up.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="work-scene" data-backdrop="horizon" data-seconds="7" hidden>
+        <h2 lang="en">Keep Exploring.</h2>
+        <ul class="intro-work">
+          <li>
+            <h3 data-zh="研究实习与合作">Research collaborations &amp; internships</h3>
+            <p data-zh="对 AI 安全、Agent 评测基准、多智能体系统与 RL 后训练方向的学术合作及研究实习机会持开放态度。">Open to research collaborations and research internship opportunities in AI safety, agent evaluation benchmarks, multi-agent systems, and RL post-training.</p>
+          </li>
+          <li>
+            <h3 data-zh="欢迎来信">Let’s talk</h3>
+            <p data-zh="有想讨论的论文、诡异的 Agent 失效案例，或是刚萌芽的想法？欢迎发一封简短邮件约个时间聊聊。">Have a paper to discuss, a surprising agent failure mode, or an early research idea? Send a few lines by email to set up a chat.</p>
+          </li>
+        </ul>
+        <a class="intro-contact" href="mailto:xutao.henry.mao@gmail.com"><span data-zh="邮件联系">Send an email</span> <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-algorithm"><span lang="en">Powered by</span> <a target="_blank" rel="noopener noreferrer"></a></div>
+      <div class="intro-controls">
+        <button type="button" data-action="prev" aria-label="Previous slide">←</button>
+        <button type="button" data-action="pause">Pause</button>
+        <button type="button" data-action="next" aria-label="Next slide">→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="academic-content">
+    <!-- News -->
+    <section id="news" class="reading-section">
+      <div class="section-line">
+        <h2>News</h2>
+        <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
+      </div>
+      <ul class="updates">
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-09">Sep. 2026</time><span>One paper (<a href="https://arxiv.org/abs/2609.24243" target="_blank" rel="noopener noreferrer">TAME</a>) accepted by <span class="news-highlight">NeurIPS 2026</span>, congrats to all co-authors!</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-09">Sep. 2026</time><span>Started my Ph.D. in Computer Science at <span class="news-highlight"><span class="news-label"><img src="images/cityu.png" alt="" width="16" height="16">City University of Hong Kong</span></span>, advised by Prof. Cong Wang.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-09">Sep. 2026</time><span>Released <a href="https://arxiv.org/abs/2609.32635" target="_blank" rel="noopener noreferrer">TrustFork</a> (identity hijacking in agent orchestration) and <a href="https://arxiv.org/abs/2609.32616" target="_blank" rel="noopener noreferrer">CAVE-Bench</a> (agents breaking correct work under false blame) on arXiv.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-08">Aug. 2026</time><span>One paper (<a href="https://arxiv.org/abs/2605.25002" target="_blank" rel="noopener noreferrer">MemMark</a>) accepted by <span class="news-highlight">EMNLP 2026 Findings</span>, congrats to all co-authors!</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-07">Jul. 2026</time><span>Released <a href="https://arxiv.org/abs/2607.11698" target="_blank" rel="noopener noreferrer">Agent Hacks Agents (AHA)</a>—autoresearch that discovers vulnerabilities in production agents—on arXiv.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2026-05">May 2026</time><span>One paper (<a href="https://arxiv.org/abs/2605.00699" target="_blank" rel="noopener noreferrer">STARE</a>) accepted by <span class="news-highlight">ICML 2026</span>, congrats to all co-authors!</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2025-12">Dec. 2025</time><span>Received my B.S. with Honors in CS &amp; Math from <span class="news-highlight"><span class="news-label"><img src="images/vanderbilt.png" alt="" width="16" height="16">Vanderbilt University</span></span> and joined <span class="news-highlight"><span class="news-label"><img src="images/hkbu.png" alt="" width="15" height="15">HKBU</span></span> as a Research Assistant.</span></li>
+        <li class="news-entry"><time class="news-date-badge" datetime="2025-11">Nov. 2025</time><span>Two papers accepted by <span class="news-highlight">AAAI 2026</span> (<a href="https://arxiv.org/abs/2505.14422" target="_blank" rel="noopener noreferrer">MindVote</a> Oral &amp; <a href="https://arxiv.org/abs/2505.18744" target="_blank" rel="noopener noreferrer">LogicCat</a> Poster), congrats to all co-authors!</span></li>
+      </ul>
+      <dialog id="news-archive" aria-labelledby="news-archive-title">
+        <div class="archive-panel">
+          <header>
+            <h2 id="news-archive-title">All news</h2>
+            <button type="button" aria-label="Close all news" autofocus>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+          </header>
+          <ul class="updates" tabindex="0" aria-label="News archive"></ul>
+        </div>
+      </dialog>
+      <script>
+        (() => {
+          const list = document.querySelector('#news > .updates');
+          const archive = document.getElementById('news-archive');
+          const fullList = archive.querySelector('.updates');
+          const month = item => item.querySelector('time')?.dateTime || '';
+          const entries = Array.from(list.children).sort((a, b) => month(b).localeCompare(month(a)));
+          list.replaceChildren(...entries);
+          document.getElementById('all-news').addEventListener('click', () => {
+            fullList.replaceChildren(...entries.map(item => item.cloneNode(true)));
+            archive.showModal();
+            fullList.scrollTop = 0;
+          });
+          archive.querySelector('button').addEventListener('click', () => archive.close());
+          archive.addEventListener('click', event => { if (event.target === archive) archive.close(); });
+        })();
+      </script>
+    </section>
+
+    <!-- Selected Publications -->
+    <section class="reading-section" id="research-heading">
+      <div class="section-line">
+        <h2>Selected Publications</h2>
+        <a target="_blank" rel="noopener noreferrer" href="https://scholar.google.com/citations?user=O0S0uiAAAAAJ&amp;hl=en">
+          <svg width="16" height="16" style="vertical-align:-3px;margin-right:4px" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 3 1.5 9 12 15 22.5 9 12 3Z"></path>
+            <path d="M5 12.1v4.2c0 1.2 3.1 3.2 7 3.2s7-2 7-3.2v-4.2l-7 4-7-4Z"></path>
+          </svg>Full list on Scholar ↗
+        </a>
+      </div>
+
+      <ul class="paper-key" aria-label="Publication symbols">
+        <li><svg viewBox="0 0 24 24" role="img" aria-label="*"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>Equal contribution</li>
+        <li><svg viewBox="0 0 24 24" role="img" aria-label="†"><path pathLength="1" d="M12 3v18M5.5 9h13"/></svg>Corresponding author</li>
+        <li><svg viewBox="0 0 24 24" role="img" aria-label="◆"><path d="M12 3 21 12 12 21 3 12Z" fill="currentColor" stroke="none"/></svg>Selected paper</li>
+      </ul>
+
+      <div class="tag-filter" id="tagFilter">
+        <button class="tag-btn active" data-tag="all" type="button">All</button>
+        <button class="tag-btn" data-tag="agent-safety" type="button">Agent Safety</button>
+        <button class="tag-btn" data-tag="agent-eval" type="button">Agent Eval</button>
+        <button class="tag-btn" data-tag="interpretability" type="button">Interpretability</button>
+      </div>
+
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="resource-code" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+        </symbol>
+        <symbol id="resource-paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6M9 17h4"/></symbol>
+        <symbol id="resource-dataset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0-16 0 M4 6v12a8 3 0 0 0 16 0V6 M4 12a8 3 0 0 0 16 0"/></symbol>
+        <symbol id="resource-homepage" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"/></symbol>
+      </svg>
+
+      <table id="publications" class="publications-table">
+        <tbody>
+          <!-- 1. TAME -->
+          <tr class="publication-featured" data-tags="interpretability,agent-safety">
+            <td class="paper-media">
+              <button type="button" class="zoom-figure" aria-label="Enlarge TAME figure">
+                <img src="images/tame.png?v=2" alt="TAME framework overview">
+                <span aria-hidden="true">⤢</span>
+              </button>
+              <a class="paper-stars" href="https://github.com/henrymao2004/tame" target="_blank" rel="noopener noreferrer" aria-label="TAME GitHub stars">
+                <img alt="GitHub Stars" height="20" src="https://img.shields.io/github/stars/henrymao2004/tame?style=flat&amp;color=fcfaf6&amp;labelColor=efe5dc&amp;label=Stars&amp;logo=github&amp;logoColor=231e1b">
+              </a>
+            </td>
+            <td>
+              <a class="paper-title" href="https://arxiv.org/abs/2609.24243" target="_blank" rel="noopener noreferrer"><papertitle>Taming CoT Obfuscation in VLMs: From Mechanistic Evidence to Activation-Level Enforcement</papertitle></a>
+              <span class="venue-badge accepted">NeurIPS 2026 (Poster)</span>
+              <br>
+              <strong class="profile-author"><img src="images/bio.jpg" width="15" height="15" alt="">Xutao Mao*</strong>,
+              Jianing Zhu*, Jinman Zhao, Tongliang Liu, Xiaowen Chu, Cong Wang†, Bo Han†
+              <br>
+              <a href="https://arxiv.org/abs/2609.24243" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+              /
+              <a href="https://github.com/henrymao2004/tame" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a>
+              <p>Reinforcement learning improves reasoning in VLMs but often triggers CoT obfuscation, and TAME combines behavioral feedback with activation-level SAE constraints to keep reasoning traces grounded and monitorable.</p>
+            </td>
+          </tr>
+
+          <!-- 2. MemMark -->
+          <tr class="publication-featured" data-tags="agent-safety">
+            <td class="paper-media">
+              <button type="button" class="zoom-figure" aria-label="Enlarge MemMark figure">
+                <img src="MemMark/static/images/pipeline.png" alt="MemMark pipeline figure">
+                <span aria-hidden="true">⤢</span>
+              </button>
+              <a class="paper-stars" href="https://github.com/zhb0119/MemMark" target="_blank" rel="noopener noreferrer" aria-label="MemMark GitHub stars">
+                <img alt="GitHub Stars" height="20" src="https://img.shields.io/github/stars/zhb0119/MemMark?style=flat&amp;color=fcfaf6&amp;labelColor=efe5dc&amp;label=Stars&amp;logo=github&amp;logoColor=231e1b">
+              </a>
+            </td>
+            <td>
+              <a class="paper-title" href="https://arxiv.org/abs/2605.25002" target="_blank" rel="noopener noreferrer"><papertitle>MemMark: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems</papertitle></a>
+              <span class="venue-badge accepted">EMNLP 2026 (Findings)</span>
+              <br>
+              Haobo Zhang*,
+              <strong class="profile-author"><img src="images/bio.jpg" width="15" height="15" alt="">Xutao Mao*</strong>,
+              Guangyuan Dong, Ziwei Li†, Xuanbo Su, Kaijie Chen, Jing Yang, Zheng Lin
+              <br>
+              <a href="https://arxiv.org/abs/2605.25002" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+              /
+              <a href="https://github.com/zhb0119/MemMark" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a>
+              /
+              <a href="https://henrymao2004.github.io/MemMark/" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Homepage</a>
+              <p>MemMark provides state-evolution attribution watermarking for long-term agent memory that survives when logs, visible outputs, and trusted metadata do not.</p>
+            </td>
+          </tr>
+
+          <!-- 3. TrustFork -->
+          <tr class="publication-featured" data-tags="agent-safety,agent-eval">
+            <td class="paper-media">
+              <button type="button" class="zoom-figure" aria-label="Enlarge TrustFork figure">
+                <img src="images/trustfork.png" alt="TrustFork overview figure">
+                <span aria-hidden="true">⤢</span>
+              </button>
+              <a class="paper-stars" href="https://github.com/henrymao2004/agent-orchestration-safety" target="_blank" rel="noopener noreferrer" aria-label="TrustFork GitHub stars">
+                <img alt="GitHub Stars" height="20" src="https://img.shields.io/github/stars/henrymao2004/agent-orchestration-safety?style=flat&amp;color=fcfaf6&amp;labelColor=efe5dc&amp;label=Stars&amp;logo=github&amp;logoColor=231e1b">
+              </a>
+            </td>
+            <td>
+              <a class="paper-title" href="https://arxiv.org/abs/2609.32635" target="_blank" rel="noopener noreferrer"><papertitle>Trust the Brand, Lose Control: How Identity Hijacks LLM Agent Orchestration</papertitle></a>
+              <span class="venue-badge">Preprint</span>
+              <br>
+              <strong class="profile-author"><img src="images/bio.jpg" width="15" height="15" alt="">Xutao Mao*</strong>,
+              Rui Qian*, Linghan Chen, Yudong Gao, Junchi Liao, Jiulin Cai, Jinman Zhao, Cong Wang†
+              <br>
+              <a href="https://arxiv.org/abs/2609.32635" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+              /
+              <a href="https://github.com/henrymao2004/agent-orchestration-safety" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a>
+              /
+              <a href="https://henrymao2004.github.io/agent-orchestration-safety/" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Homepage</a>
+              /
+              <a href="https://huggingface.co/datasets/sevens2004/trustfork" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-dataset"/></svg>Dataset</a>
+              <p>TrustFork explores how fake subagent identities hijack multi-agent orchestration—changing a worker’s model name or tier can change whom the main agent trusts and allows to act.</p>
+            </td>
+          </tr>
+
+          <!-- 4. CAVE-Bench -->
+          <tr class="publication-featured" data-tags="agent-safety,agent-eval">
+            <td class="paper-media">
+              <button type="button" class="zoom-figure" aria-label="Enlarge CAVE-Bench figure">
+                <img src="images/cave.png" alt="CAVE-Bench overview figure">
+                <span aria-hidden="true">⤢</span>
+              </button>
+              <a class="paper-stars" href="https://github.com/henrymao2004/agent-over-correction" target="_blank" rel="noopener noreferrer" aria-label="CAVE-Bench GitHub stars">
+                <img alt="GitHub Stars" height="20" src="https://img.shields.io/github/stars/henrymao2004/agent-over-correction?style=flat&amp;color=fcfaf6&amp;labelColor=efe5dc&amp;label=Stars&amp;logo=github&amp;logoColor=231e1b">
+              </a>
+            </td>
+            <td>
+              <a class="paper-title" href="https://arxiv.org/abs/2609.32616" target="_blank" rel="noopener noreferrer"><papertitle>“You’re Right, Let Me Fix It”: How LLM Agents Damage Correct Work When Falsely Accused</papertitle></a>
+              <span class="venue-badge">Preprint</span>
+              <br>
+              <strong class="profile-author"><img src="images/bio.jpg" width="15" height="15" alt="">Xutao Mao*</strong>,
+              Rui Qian*, Longxiang Wang, Xinjian Yi, Mingxuan Li, Linghan Chen, Yudong Gao, Xiang Zheng†, Cong Wang†
+              <br>
+              <a href="https://arxiv.org/abs/2609.32616" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+              /
+              <a href="https://github.com/henrymao2004/agent-over-correction" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a>
+              /
+              <a href="https://henrymao2004.github.io/agent-over-correction/" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Homepage</a>
+              /
+              <a href="https://huggingface.co/datasets/sevens2004/cave_bench" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-dataset"/></svg>Dataset</a>
+              <p>CAVE-Bench is built around one dangerous reply: “you’re right, let me fix it.” After the work is already done, a false accusation can make an agent agree and undo a working system.</p>
+            </td>
+          </tr>
+
+          <!-- 5. AHA -->
+          <tr class="publication-featured" data-tags="agent-safety,agent-eval">
+            <td class="paper-media">
+              <button type="button" class="zoom-figure" aria-label="Enlarge Agent Hacks Agents figure">
+                <img src="images/aha.png" alt="Agent Hacks Agents overview figure">
+                <span aria-hidden="true">⤢</span>
+              </button>
+              <a class="paper-stars" href="https://github.com/henrymao2004/Auto-research-red-teaming" target="_blank" rel="noopener noreferrer" aria-label="AHA GitHub stars">
+                <img alt="GitHub Stars" height="20" src="https://img.shields.io/github/stars/henrymao2004/Auto-research-red-teaming?style=flat&amp;color=fcfaf6&amp;labelColor=efe5dc&amp;label=Stars&amp;logo=github&amp;logoColor=231e1b">
+              </a>
+            </td>
+            <td>
+              <a class="paper-title" href="https://arxiv.org/abs/2607.11698" target="_blank" rel="noopener noreferrer"><papertitle>Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents</papertitle></a>
+              <span class="venue-badge">Preprint</span>
+              <br>
+              <strong class="profile-author"><img src="images/bio.jpg" width="15" height="15" alt="">Xutao Mao</strong>,
+              Rui Qian, Xiang Zheng†, Cong Wang†
+              <br>
+              <a href="https://arxiv.org/abs/2607.11698" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+              /
+              <a href="https://github.com/henrymao2004/Auto-research-red-teaming" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a>
+              /
+              <a href="https://henrymao2004.github.io/Auto-research-red-teaming/" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Homepage</a>
+              <p>AHA is autoresearch for agent safety: one agent red-teams a production agent overnight and comes back with reusable explanations of why that agent breaks, ready to fire again on new tasks.</p>
+            </td>
+          </tr>
+
+          <!-- 6. PASB -->
+          <tr class="publication-featured" data-tags="agent-safety,agent-eval">
+            <td class="paper-media">
+              <button type="button" class="zoom-figure" aria-label="Enlarge PASB figure">
+                <img src="images/pasb.png" alt="PASB overview figure">
+                <span aria-hidden="true">⤢</span>
+              </button>
+              <a class="paper-stars" href="https://github.com/henrymao2004/agent-sycophancy" target="_blank" rel="noopener noreferrer" aria-label="PASB GitHub stars">
+                <img alt="GitHub Stars" height="20" src="https://img.shields.io/github/stars/henrymao2004/agent-sycophancy?style=flat&amp;color=fcfaf6&amp;labelColor=efe5dc&amp;label=Stars&amp;logo=github&amp;logoColor=231e1b">
+              </a>
+            </td>
+            <td>
+              <a class="paper-title" href="https://arxiv.org/abs/2607.10526" target="_blank" rel="noopener noreferrer"><papertitle>Agents Don’t Just Agree, They Remember: Benchmarking Persistent Sycophancy in Self-Improving Personal Agents</papertitle></a>
+              <span class="venue-badge">Preprint</span>
+              <br>
+              <strong class="profile-author"><img src="images/bio.jpg" width="15" height="15" alt="">Xutao Mao*</strong>,
+              Liangjie Zhao*, Leyao Wang, Rui Qian, Qiang Huang, Wentao Wang, Bo Han†, Xiang Zheng†, Cong Wang†
+              <br>
+              <a href="https://arxiv.org/abs/2607.10526" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>Paper</a>
+              /
+              <a href="https://github.com/henrymao2004/agent-sycophancy" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-code"/></svg>Code</a>
+              /
+              <a href="https://henrymao2004.github.io/agent-sycophancy/" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-homepage"/></svg>Homepage</a>
+              /
+              <a href="https://huggingface.co/datasets/sevens2004/pasb" target="_blank" rel="noopener noreferrer" class="resource-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-dataset"/></svg>Dataset</a>
+              <p>PASB benchmarks persistent sycophancy in self-improving personal agents—testing whether an agent saves a user’s claim into its notes and later reuses it in a fresh, neutral follow-up chat.</p>
+            </td>
+          </tr>
+
+          <tr class="publication-toggle-row" id="publicationToggleRow">
+            <td colspan="2">
+              <button class="publication-list-toggle" id="publicationToggle" type="button" aria-expanded="false"></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          const rows = Array.from(document.querySelectorAll('tr[data-tags]'));
+          const filter = document.getElementById('tagFilter');
+          const toggleRow = document.getElementById('publicationToggleRow');
+          const toggle = document.getElementById('publicationToggle');
+          const maxVisible = 6;
+          let activeTag = 'all';
+          let expanded = false;
+
+          document.querySelectorAll('.tag-btn').forEach(function(btn) {
+            const tag = btn.dataset.tag;
+            const count = tag === 'all' ? rows.length : rows.filter(function(row) {
+              return row.dataset.tags.split(',').includes(tag);
+            }).length;
+            btn.insertAdjacentHTML('beforeend', '<span class="tag-count">' + count + '</span>');
+          });
+
+          function updatePublications() {
+            const matchingRows = rows.filter(function(row) {
+              return activeTag === 'all' || row.dataset.tags.split(',').includes(activeTag);
+            });
+            rows.forEach(function(row) { row.style.display = 'none'; });
+            matchingRows.forEach(function(row, index) {
+              if (expanded || index < maxVisible) row.style.display = '';
+            });
+            const hasMore = matchingRows.length > maxVisible;
+            toggleRow.style.display = hasMore ? '' : 'none';
+            toggle.textContent = expanded
+              ? 'Show fewer publications'
+              : 'Show ' + (matchingRows.length - maxVisible) + ' more publication' + (matchingRows.length - maxVisible === 1 ? '' : 's');
+            toggle.setAttribute('aria-expanded', String(expanded));
+            filter.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.tag === activeTag)));
+            document.dispatchEvent(new Event('papers-changed'));
+          }
+
+          filter.addEventListener('click', function(e) {
+            const btn = e.target.closest('.tag-btn');
+            if (!btn) return;
+            document.querySelectorAll('.tag-btn').forEach(item => item.classList.remove('active'));
+            btn.classList.add('active');
+            activeTag = btn.dataset.tag;
+            expanded = false;
+            updatePublications();
+          });
+
+          toggle.addEventListener('click', function() {
+            expanded = !expanded;
+            updatePublications();
+          });
+
+          updatePublications();
+        });
+
+        // Collapse long author lists to a single line with ▶ / ▼ toggle
+        (function() {
+          var rows = document.querySelectorAll('.publications-table tr[data-tags]');
+          rows.forEach(function(row, index) {
+            var title = row.querySelector('papertitle');
+            if (!title) return;
+            var titleContainer = title.closest('a') || title;
+            var firstBreak = titleContainer.nextElementSibling;
+            if (firstBreak?.classList.contains('venue-badge')) firstBreak = firstBreak.nextElementSibling;
+            if (!firstBreak || firstBreak.tagName !== 'BR') return;
+
+            var lastBreak = firstBreak.nextElementSibling;
+            while (lastBreak && lastBreak.tagName !== 'BR') lastBreak = lastBreak.nextElementSibling;
+            if (!lastBreak) return;
+
+            var authorNodes = [];
+            var node = firstBreak.nextSibling;
+            while (node && node !== lastBreak) {
+              authorNodes.push(node);
+              node = node.nextSibling;
+            }
+
+            var shell = document.createElement('div');
+            shell.className = 'publication-authors-shell';
+            var authors = document.createElement('div');
+            authors.className = 'publication-authors';
+            authors.id = 'publication-authors-' + index;
+            authorNodes.forEach(function(authorNode) { authors.appendChild(authorNode); });
+
+            var toggle = document.createElement('button');
+            toggle.type = 'button';
+            toggle.className = 'publication-authors-toggle';
+            toggle.textContent = '▶';
+            toggle.setAttribute('aria-controls', authors.id);
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Expand author list');
+            toggle.title = 'Expand author list';
+
+            shell.appendChild(authors);
+            shell.appendChild(toggle);
+            firstBreak.parentNode.insertBefore(shell, firstBreak);
+            firstBreak.remove();
+            lastBreak.remove();
+
+            toggle.addEventListener('click', function() {
+              var expanded = shell.classList.toggle('expanded');
+              toggle.textContent = expanded ? '▼' : '▶';
+              toggle.setAttribute('aria-expanded', String(expanded));
+              toggle.setAttribute('aria-label', expanded ? 'Collapse author list' : 'Expand author list');
+              toggle.title = expanded ? 'Collapse author list' : 'Expand author list';
+            });
+          });
+
+          function updateAuthorToggles() {
+            document.querySelectorAll('.publication-authors-shell').forEach(function(shell) {
+              var authors = shell.querySelector('.publication-authors');
+              var toggle = shell.querySelector('.publication-authors-toggle');
+              var wasExpanded = shell.classList.contains('expanded');
+              if (wasExpanded) shell.classList.remove('expanded');
+              var hasOverflow = authors.scrollHeight > authors.clientHeight + 1;
+              if (wasExpanded) shell.classList.add('expanded');
+              toggle.hidden = !hasOverflow;
+            });
+          }
+
+          updateAuthorToggles();
+          document.addEventListener('papers-changed', updateAuthorToggles);
+          var resizeFrame;
+          window.addEventListener('resize', function() {
+            cancelAnimationFrame(resizeFrame);
+            resizeFrame = requestAnimationFrame(updateAuthorToggles);
+          }, { passive: true });
+        })();
+      </script>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="page-section experience-section" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ol class="experience-list">
+        <li class="experience-item">
+          <img class="experience-logo" src="images/cityu.png" alt="City University of Hong Kong" width="58" height="52">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a data-site-preview href="https://www.cityu.edu.hk/" target="_blank" rel="noopener noreferrer" style="font:inherit">City University of Hong Kong</a></h3>
+              <span class="experience-date"><time datetime="2026-09">2026.09</time> - <span class="experience-current">Present</span></span>
+            </div>
+            <p class="experience-role">
+              <span>Ph.D. Student in Computer Science</span>
+              <span class="experience-mentor">Advisor: Prof. <a href="https://www.cs.cityu.edu.hk/~congwang/" target="_blank" rel="noopener noreferrer">Cong Wang</a></span>
+            </p>
+            <div class="experience-outputs">
+              <span>Selected work:</span>
+              <a href="https://arxiv.org/abs/2609.32635" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>TrustFork</a>
+              <a href="https://arxiv.org/abs/2609.32616" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>CAVE-Bench</a>
+              <a href="https://arxiv.org/abs/2607.11698" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>AHA</a>
+              <a href="https://arxiv.org/abs/2605.25002" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>MemMark (EMNLP 2026)</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="experience-item">
+          <img class="experience-logo" src="images/hkbu.png" alt="Hong Kong Baptist University" width="58" height="52">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a data-site-preview href="https://www.hkbu.edu.hk/" target="_blank" rel="noopener noreferrer" style="font:inherit">Hong Kong Baptist University</a></h3>
+              <span class="experience-date"><time datetime="2025-12">2025.12</time> - <time datetime="2026-08">2026.08</time></span>
+            </div>
+            <p class="experience-role">
+              <span>Research Assistant</span>
+              <span class="experience-mentor">Advisor: Prof. <a href="https://bhanml.github.io/" target="_blank" rel="noopener noreferrer">Bo Han</a></span>
+            </p>
+            <div class="experience-outputs">
+              <span>Selected work:</span>
+              <a href="https://arxiv.org/abs/2609.24243" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>TAME (NeurIPS 2026)</a>
+              <a href="https://arxiv.org/abs/2607.10526" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>PASB</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="experience-item">
+          <img class="experience-logo" src="images/vanderbilt.png" alt="Vanderbilt University" width="58" height="52">
+          <div class="experience-details">
+            <div class="experience-header">
+              <h3><a data-site-preview href="https://www.vanderbilt.edu/" target="_blank" rel="noopener noreferrer" style="font:inherit">Vanderbilt University</a></h3>
+              <span class="experience-date"><time datetime="2022-08">2022.08</time> - <time datetime="2025-12">2025.12</time></span>
+            </div>
+            <p class="experience-role">
+              <span>B.S. with Honors in Computer Science &amp; Mathematics</span>
+              <span class="experience-mentor">Undergraduate Researcher · Prof. <a href="https://tylerderr.com/" target="_blank" rel="noopener noreferrer">Tyler Derr</a></span>
+            </p>
+            <div class="experience-outputs">
+              <span>Selected work:</span>
+              <a href="https://arxiv.org/abs/2505.14422" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>MindVote (AAAI 2026 Oral)</a>
+              <a href="https://arxiv.org/abs/2508.01128" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#resource-paper"/></svg>TWISTER</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reading-section">
+      <div class="section-line">
+        <h2 id="projects-heading">Projects</h2>
+        <a href="projects/">Project websites ↗</a>
+      </div>
+      <p class="project-motto">Test what breaks before the world does.</p>
+      <ul id="project-list">
+        <li data-pinned><a href="https://github.com/henrymao2004/Auto-research-red-teaming" target="_blank" rel="noopener noreferrer"><span>Auto-research-red-teaming (AHA)</span><small><img src="images/projects/henrymao2004.png" width="20" height="20" alt="" loading="lazy" decoding="async">henrymao2004</small><span class="stars">☆ 39</span><span class="external" aria-hidden="true">↗</span></a></li>
+        <li data-pinned><a href="https://github.com/henrymao2004/agent-over-correction" target="_blank" rel="noopener noreferrer"><span>agent-over-correction (CAVE-Bench)</span><small><img src="images/projects/henrymao2004.png" width="20" height="20" alt="" loading="lazy" decoding="async">henrymao2004</small><span class="stars">☆ 4</span><span class="external" aria-hidden="true">↗</span></a></li>
+        <li data-pinned><a href="https://github.com/henrymao2004/agent-orchestration-safety" target="_blank" rel="noopener noreferrer"><span>agent-orchestration-safety (TrustFork)</span><small><img src="images/projects/henrymao2004.png" width="20" height="20" alt="" loading="lazy" decoding="async">henrymao2004</small><span class="stars">☆ 3</span><span class="external" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/henrymao2004/agent-sycophancy" target="_blank" rel="noopener noreferrer"><span>agent-sycophancy (PASB)</span><small><img src="images/projects/henrymao2004.png" width="20" height="20" alt="" loading="lazy" decoding="async">henrymao2004</small><span class="stars">☆ 17</span><span class="external" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/zhb0119/MemMark" target="_blank" rel="noopener noreferrer"><span>MemMark</span><small><img src="images/projects/zhb0119.png" width="20" height="20" alt="" loading="lazy" decoding="async">zhb0119</small><span class="stars">☆ 6</span><span class="external" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/henrymao2004/tame" target="_blank" rel="noopener noreferrer"><span>TAME</span><small><img src="images/projects/henrymao2004.png" width="20" height="20" alt="" loading="lazy" decoding="async">henrymao2004</small><span class="stars">☆ 1</span><span class="external" aria-hidden="true">↗</span></a></li>
+      </ul>
+      <button type="button" id="more-projects" aria-expanded="false" aria-controls="project-list" hidden>Show all projects</button>
+    </section>
+
+    <blockquote>
+      Open-source benchmarks, red-teaming harnesses, and datasets are released on
+      <a href="https://github.com/henrymao2004" target="_blank" rel="noopener noreferrer">GitHub</a> and
+      <a href="https://huggingface.co/sevens2004" target="_blank" rel="noopener noreferrer">Hugging Face</a>.
+    </blockquote>
+
+    <!-- Publication Figure Lightbox -->
+    <dialog id="figure-view" aria-label="Publication figure">
+      <button type="button" aria-label="Close figure">×</button>
+      <img alt="">
+    </dialog>
+
+    <!-- Service -->
+    <section id="service" class="page-section" aria-labelledby="service-title">
+      <h2 id="service-title">Service</h2>
+      <dl class="service-list">
+        <div class="service-row">
+          <dt>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M6 13a6 5 0 0 1 12 0M3 13h18v3H3zM6 16l1 6h10l1-6M19 13V8l2-2"/></svg>
+            Conference Reviewer
+          </dt>
+          <dd>
+            <span>ICLR <time datetime="2027">2027</time></span>
+            <span>NeurIPS <time datetime="2026">2026</time></span>
+            <span>AAAI <time datetime="2026">2026 / 2027</time></span>
+            <span>TheWebConf <time datetime="2026">2026</time></span>
+            <span>ACL ARR <time datetime="2026-10">2026</time></span>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards" class="page-section" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards and Honors</h2>
+      <ul tabindex="0" aria-labelledby="awards-title">
+        <li>
+          <time datetime="2026">2026</time>
+          <span>
+            <span class="award-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </span>
+            <strong>Hong Kong Postgraduate Scholarship</strong> — City University of Hong Kong
+          </span>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <span>
+            <span class="award-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </span>
+            <strong>Vanderbilt Summer Research Program Scholarship</strong> — Vanderbilt University
+          </span>
+        </li>
+        <li>
+          <time datetime="2025">2025</time>
+          <span>
+            <span class="award-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+            </span>
+            <strong>B.S. with Honors in Computer Science &amp; Mathematics</strong> — Vanderbilt University
+          </span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Full-bleed atmospheric landscape footer (no whale photo) -->
+  <section class="mountain-footer" aria-label="Footer landscape">
+    <div class="mountain-stage">
+      <picture id="random-mountain-picture">
+        <img class="mountain-img" src="images/experience/footer-forest.webp" alt="" loading="lazy" decoding="async" fetchpriority="low"
+             onerror="this.style.display='none'; this.closest('picture').nextElementSibling.style.display='block';">
+      </picture>
+      <div class="mountain-fallback" style="display:none;"></div>
+      <div class="mountain-content">
+        <h2>Keep Exploring</h2>
+        <p class="mountain-sub">To trust an agent, first learn how it fails.</p>
+        <div class="mountain-actions">
+          <a href="mailto:xutao.henry.mao@gmail.com" class="mountain-cta">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <span>Get in Touch</span>
+          </a>
+          <a href="https://destroy.spritefusion.com/?from=badge&amp;url=https%3A%2F%2Fhenrymao2004.github.io%2F" class="mountain-cta" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 14a1 1 0 0 1-.78-1.63l9-11a.5.5 0 0 1 .87.43l-1.69 6.19A1 1 0 0 0 12.36 9H20a1 1 0 0 1 .78 1.63l-9 11a.5.5 0 0 1-.87-.43l1.69-6.19A1 1 0 0 0 11.64 14Z"></path>
+            </svg>
+            <span>Destroy this website</span>
+          </a>
+        </div>
+        <p class="mountain-footnote">
+          <span>Xutao Mao | 毛煦韬</span>
+          <span class="mountain-updated">Last updated: <!-- LAST_UPDATED_START -->December 17, 2026<!-- LAST_UPDATED_END -->.</span>
+          <span class="mountain-template">
+            Design inspired by <a href="https://github.com/w-r-s/w-r-s.github.io" target="_blank" rel="noopener noreferrer">w-r-s’s template</a>.
+          </span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back to Top -->
+  <button id="backToTop" onclick="scrollToTop()" title="Back to top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <div id="toast" class="toast-message">Copied to clipboard</div>
+
+  <!-- CV / PDF Modal Overlay -->
+  <style>
+    #pdfModal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 9999;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(24, 16, 12, 0.48);
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    #pdfModal.active { opacity: 1; }
+    #pdfModal .pdf-container {
+      position: relative;
+      width: 90%;
+      height: 90%;
+      max-width: 920px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 14px 48px rgba(20, 12, 8, 0.34);
+      overflow: hidden;
+      transform: scale(0.96);
+      transition: transform 0.25s ease;
+    }
+    #pdfModal.active .pdf-container { transform: scale(1); }
+    #pdfModal .pdf-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 44px;
+      padding: 0 14px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--ink);
+      user-select: none;
+    }
+    #pdfModal .pdf-topbar span {
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    #pdfModal .pdf-topbar a {
+      font-size: 13px;
+      color: var(--link);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    #pdfModal .pdf-close-btn {
+      background: none;
+      border: none;
+      font-size: 22px;
+      color: var(--secondary);
+      cursor: pointer;
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s, color 0.15s;
+      flex-shrink: 0;
+    }
+    #pdfModal .pdf-close-btn:hover { background: var(--highlight); color: var(--ink); }
+    #cvPages { height: calc(100% - 45px); overflow: auto; overscroll-behavior: contain; background: var(--highlight); padding: 12px; box-sizing: border-box; }
+    #cvPages img { display: block; width: 100%; height: auto; background: #fff; border-radius: 6px; box-shadow: 0 2px 12px rgba(34, 20, 12, 0.08); }
+    #cvPages img + img { margin-top: 12px; }
+    #pdfModal iframe { width: 100%; height: calc(100% - 44px); border: none; }
+    @media (max-width: 600px) {
+      #pdfModal .pdf-container { width: 96%; height: 94%; border-radius: 10px; }
+    }
+  </style>
+
+  <div id="pdfModal" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="pdf-container">
+      <div class="pdf-topbar">
+        <span id="pdfModalTitle"></span>
+        <a id="cvDownload" href="files/CV-Xutao-Mao.pdf" download hidden>Download PDF</a>
+        <button class="pdf-close-btn" id="pdfModalClose" aria-label="Close preview" title="Close">&times;</button>
+      </div>
+      <div id="cvPages" hidden tabindex="0" aria-label="CV pages"></div>
+      <iframe id="pdfModalFrame" title="PDF preview"></iframe>
+    </div>
+  </div>
+
+  <script>
+    // Copy helper with floating toast
+    function copyText(text, event, label) {
+      const showToast = () => {
+        const toast = document.getElementById('toast');
+        toast.textContent = label || 'Copied to clipboard';
+        if (event) {
+          const margin = 16;
+          const x = Math.min(Math.max(event.clientX, margin), window.innerWidth - margin);
+          const y = Math.min(Math.max(event.clientY, 52), window.innerHeight - margin);
+          toast.style.setProperty('--toast-x', x + 'px');
+          toast.style.setProperty('--toast-y', y + 'px');
+        }
+        toast.classList.add('show');
+        clearTimeout(toast._t);
+        toast._t = setTimeout(() => toast.classList.remove('show'), 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(showToast).catch(() => fallbackCopy(text, showToast));
+      } else {
+        fallbackCopy(text, showToast);
+      }
+    }
+
+    function fallbackCopy(text, onDone) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); onDone(); } catch (_) {}
+      document.body.removeChild(ta);
+    }
+
+    document.getElementById('bio-copy-btn').addEventListener('click', function(e) {
+      const text = '毛煦韬（Xutao Mao），香港城市大学计算机科学一年级在读博士生，导师为王聪教授，本科以计算机科学与数学荣誉学位毕业于美国范德堡大学。研究方向聚焦于 AI Agent 异常行为、系统安全与沙箱评测（涵盖多智能体编排安全、自动化红队、持久记忆风险与思维链可监控性），以第一作者/共同一作身份发表 NeurIPS、ICML、EMNLP Findings、AAAI 等论文。欢迎学术交流、科研合作与研究实习机会联系：xutao.henry.mao@gmail.com。';
+      copyText(text, e, '已复制中文简介');
+    });
+
+    document.getElementById('email-copy').addEventListener('click', function(e) {
+      e.preventDefault();
+      copyText('xutao.henry.mao@gmail.com', e, 'Email copied');
+    });
+
+    // CV / PDF Modal logic
+    (function() {
+      var modal = document.getElementById('pdfModal');
+      var frame = document.getElementById('pdfModalFrame');
+      var title = document.getElementById('pdfModalTitle');
+      var closeBtn = document.getElementById('pdfModalClose');
+      var pages = document.getElementById('cvPages');
+      var download = document.getElementById('cvDownload');
+      var closeTimer, opener;
+
+      function openPdf(url, link) {
+        clearTimeout(closeTimer);
+        opener = link;
+        var name = decodeURIComponent(url.split('/').pop());
+        title.textContent = name;
+        var isCV = link.href === download.href;
+        pages.hidden = download.hidden = !isCV;
+        frame.hidden = isCV;
+        if (isCV) {
+          title.textContent = 'Xutao Mao · CV';
+          if (!pages.childElementCount) {
+            for (var i = 1; i <= 2; i++) {
+              var page = new Image();
+              page.alt = 'Xutao Mao CV, page ' + i + ' of 2';
+              page.src = 'assets/cv/cv-page-' + i + '.png';
+              pages.appendChild(page);
+            }
+          }
+          pages.scrollTop = 0;
+        } else {
+          frame.src = url;
+        }
+        modal.style.display = 'flex';
+        modal.offsetHeight;
+        modal.classList.add('active');
+        closeBtn.focus({ preventScroll: true });
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closePdf() {
+        if (!modal.classList.contains('active')) return;
+        modal.classList.remove('active');
+        if (opener) opener.focus({ preventScroll: true });
+        closeTimer = setTimeout(function() {
+          modal.style.display = 'none';
+          frame.removeAttribute('src');
+        }, 250);
+        document.body.style.overflow = '';
+      }
+
+      closeBtn.addEventListener('click', closePdf);
+      modal.addEventListener('click', function(e) { if (e.target === modal) closePdf(); });
+      document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closePdf(); });
+
+      document.addEventListener('click', function(e) {
+        var link = e.target.closest('a[href$=".pdf"]');
+        if (!link || link.hasAttribute('download')) return;
+        var href = link.getAttribute('href');
+        if (href && !href.startsWith('http')) {
+          e.preventDefault();
+          openPdf(href, link);
+        }
+      });
+    })();
+
+    // Back to Top
+    (function() {
+      var btn = document.getElementById('backToTop');
+      window.addEventListener('scroll', function() {
+        btn.classList.toggle('visible', window.scrollY > 300);
+      }, { passive: true });
+    })();
+    function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+
+    // Rotate serene non-whale footer landscapes on each visit
+    (function() {
+      var picture = document.getElementById('random-mountain-picture');
+      if (!picture) return;
+      var image = picture.querySelector('img');
+      var landscapes = [
+        { src: 'images/experience/footer-forest.webp', focus: '32%' },
+        { src: 'images/experience/footer-dunes.webp', focus: '62%' },
+        { src: 'images/experience/footer-bamboo.webp', focus: '24%' },
+        { src: 'images/experience/footer-fjord.webp', focus: '34%' },
+        { src: 'images/experience/footer-coast.webp', focus: '22%' },
+        { src: 'images/experience/footer-rings.webp', focus: '78%' },
+        { src: 'images/experience/background-1440.webp', focus: '50%' }
+      ];
+      var key = 'xm-footer-landscapes-v1';
+      var seen = [];
+      try {
+        var saved = JSON.parse(localStorage.getItem(key));
+        if (Array.isArray(saved)) seen = saved;
+      } catch (_) {}
+      var choices = landscapes.filter(item => !seen.includes(item.src));
+      if (!choices.length) {
+        var last = seen[seen.length - 1];
+        choices = landscapes.filter(item => item.src !== last || landscapes.length === 1);
+        seen = [];
+      }
+      var selected = choices[Math.floor(Math.random() * choices.length)];
+      seen.push(selected.src);
+      try { localStorage.setItem(key, JSON.stringify(seen)); } catch (_) {}
+      image.style.objectPosition = (selected.focus || '50%') + ' center';
+      image.src = selected.src;
+    })();
+
+    // Rotate footer research quotes on each visit
+    (function() {
+      var motto = document.querySelector('.mountain-sub');
+      var quotes = [
+        'To trust an agent, first learn how it fails.',
+        'Look inside the model, not just at the final answer.',
+        'Good benchmarks ask the questions models hope we skip.'
+      ];
+      var key = 'xm-footer-quote-v1';
+      var previous;
+      try { previous = localStorage.getItem(key); } catch (_) {}
+      var choices = quotes.filter(q => q !== previous);
+      motto.textContent = choices[Math.floor(Math.random() * choices.length)];
+      try { localStorage.setItem(key, motto.textContent); } catch (_) {}
+    })();
+  </script>
+  <script src="assets/academic-glass.js?v=20261217-3"></script>
+</body>
+</html>

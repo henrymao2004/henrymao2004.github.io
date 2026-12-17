@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Selected Projects · Xutao Mao | 毛煦韬</title>
+  <meta name="author" content="Xutao Mao">
+  <meta name="description" content="Selected interactive project websites from Xutao Mao's research on agent safety and evaluation.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="../images/icon/knot.svg">
+  <link rel="preload" href="../assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../stylesheet.css?v=20261217-1">
+  <link rel="stylesheet" href="../assets/academic-glass.css?v=20261217-3">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('xm-theme') || 'light'; } catch (_) {}
+  </script>
+</head>
+<body>
+  <canvas id="sky-flock" aria-hidden="true"></canvas>
+  <script defer src="../assets/ascii-flock.js?v=20261217-2"></script>
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <header class="glass-header">
+    <a class="glass-monogram" href="../" aria-label="Xutao Mao — home">
+      <canvas width="96" height="96" aria-hidden="true">XM.</canvas>
+    </a>
+    <nav class="glass-nav" aria-label="Main navigation">
+      <span class="glass-nav-indicator" aria-hidden="true"></span>
+      <a href="../#about">About</a>
+      <a href="../#research-heading">Research</a>
+      <a href="../#experience">Experience</a>
+      <a href="./" aria-current="location">Projects</a>
+      <a href="../blog/">Blog</a>
+      <a href="../files/CV-Xutao-Mao.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+    </button>
+  </header>
+
+  <main id="academic-content">
+    <header class="subpage-header">
+      <a class="subpage-back" href="../">← Back to Homepage</a>
+      <h1>Selected Projects</h1>
+      <p>Interactive project websites from my research on agent safety and evaluation.</p>
+    </header>
+
+    <div class="site-grid">
+      <!-- 1. CAVE-Bench -->
+      <article class="site-card">
+        <a class="site-card-media" href="https://henrymao2004.github.io/agent-over-correction/" target="_blank" rel="noopener noreferrer">
+          <img src="../images/cave.png" alt="CAVE-Bench project preview">
+          <span class="site-live-pill"><span class="site-live-dot" aria-hidden="true"></span>Live site</span>
+        </a>
+        <div class="site-card-body">
+          <div class="site-card-top">
+            <h2>CAVE-Bench</h2>
+            <span class="site-card-venue">Selected · Agent Eval</span>
+          </div>
+          <p>CAVE-Bench is built around one dangerous reply: “you’re right, let me fix it.” After the work is already done, a false accusation can make an agent agree and undo a working system.</p>
+          <div class="site-card-actions">
+            <a class="site-card-cta" href="https://henrymao2004.github.io/agent-over-correction/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <a href="https://arxiv.org/abs/2609.32616" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/henrymao2004/agent-over-correction" target="_blank" rel="noopener noreferrer">Code</a>
+            <a href="https://huggingface.co/datasets/sevens2004/cave_bench" target="_blank" rel="noopener noreferrer">Dataset</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. AHA -->
+      <article class="site-card">
+        <a class="site-card-media" href="https://henrymao2004.github.io/Auto-research-red-teaming/" target="_blank" rel="noopener noreferrer">
+          <img src="../images/aha.png" alt="Agent Hacks Agents project preview">
+          <span class="site-live-pill"><span class="site-live-dot" aria-hidden="true"></span>Live site</span>
+        </a>
+        <div class="site-card-body">
+          <div class="site-card-top">
+            <h2>Agent Hacks Agents (AHA)</h2>
+            <span class="site-card-venue">Selected · Agent Safety</span>
+          </div>
+          <p>AHA is autoresearch for agent safety: one agent red-teams a production agent overnight and comes back with reusable explanations of why that agent breaks, ready to fire again on new tasks.</p>
+          <div class="site-card-actions">
+            <a class="site-card-cta" href="https://henrymao2004.github.io/Auto-research-red-teaming/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <a href="https://arxiv.org/abs/2607.11698" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/henrymao2004/Auto-research-red-teaming" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. PASB -->
+      <article class="site-card">
+        <a class="site-card-media" href="https://henrymao2004.github.io/agent-sycophancy/" target="_blank" rel="noopener noreferrer">
+          <img src="../images/pasb.png" alt="PASB project preview">
+          <span class="site-live-pill"><span class="site-live-dot" aria-hidden="true"></span>Live site &amp; Leaderboard</span>
+        </a>
+        <div class="site-card-body">
+          <div class="site-card-top">
+            <h2>PASB</h2>
+            <span class="site-card-venue">Selected · Memory Safety</span>
+          </div>
+          <p>PASB benchmarks persistent sycophancy in self-improving personal agents—testing whether an agent saves a user’s claim into its notes and later reuses it in a fresh, neutral follow-up chat.</p>
+          <div class="site-card-actions">
+            <a class="site-card-cta" href="https://henrymao2004.github.io/agent-sycophancy/" target="_blank" rel="noopener noreferrer">Visit Website ↗</a>
+            <a href="https://arxiv.org/abs/2607.10526" target="_blank" rel="noopener noreferrer">Paper</a>
+            <a href="https://github.com/henrymao2004/agent-sycophancy" target="_blank" rel="noopener noreferrer">Code</a>
+            <a href="https://huggingface.co/datasets/sevens2004/pasb" target="_blank" rel="noopener noreferrer">Dataset</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <footer class="subpage-footer">
+      <span>Xutao Mao | 毛煦韬</span>
+      <span><a href="../">Home</a> · <a href="../blog/">Blog</a> · <a href="../files/CV-Xutao-Mao.pdf" target="_blank" rel="noopener noreferrer">CV</a></span>
+    </footer>
+  </main>
+
+  <script src="../assets/academic-glass.js?v=20261217-3"></script>
+</body>
+</html>
