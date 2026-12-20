@@ -119,7 +119,6 @@ Publications
       <div class="pub-entry-links">
         <a href="https://arxiv.org/abs/2609.32635" target="_blank">Paper</a>
         <a href="https://github.com/henrymao2004/agent-orchestration-safety" target="_blank">Code</a>
-        <a href="https://henrymao2004.github.io/agent-orchestration-safety/" target="_blank">Project</a>
         <a href="https://huggingface.co/datasets/sevens2004/trustfork" target="_blank">Dataset</a>
       </div>
     </div>
@@ -200,7 +199,7 @@ Publications
       <span class="pub-list-badge">Preprint</span>
       <span class="pub-list-title">Trust the Brand, Lose Control: How Identity Hijacks LLM Agent Orchestration</span><br>
       <span class="pub-list-authors"><strong>Xutao Mao</strong>*, Rui Qian*, Linghan Chen, Yudong Gao, Junchi Liao, Jiulin Cai, Jinman Zhao, Cong Wang&dagger;</span>
-      <span class="pub-list-links"><a href="https://arxiv.org/abs/2609.32635" target="_blank">[paper]</a><a href="https://github.com/henrymao2004/agent-orchestration-safety" target="_blank">[code]</a><a href="https://henrymao2004.github.io/agent-orchestration-safety/" target="_blank">[project]</a><a href="https://huggingface.co/datasets/sevens2004/trustfork" target="_blank">[dataset]</a></span>
+      <span class="pub-list-links"><a href="https://arxiv.org/abs/2609.32635" target="_blank">[paper]</a><a href="https://github.com/henrymao2004/agent-orchestration-safety" target="_blank">[code]</a><a href="https://huggingface.co/datasets/sevens2004/trustfork" target="_blank">[dataset]</a></span>
     </li>
     <li>
       <span class="pub-list-badge">Preprint</span>
